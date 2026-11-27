@@ -80,7 +80,7 @@ export default function AboutUsSection() {
                 </Button>
 
                 <Button variant={'google'} className="sm:text-xl sm:py-6 max-sm:w-full" asChild>
-                  <Link href="https://maps.app.goo.gl/NhY8WkTB2X29Towg8" target="_blank">
+                  <Link href="https://maps.app.goo.gl/mjvonTAZzaPTGoXQ7" target="_blank">
                     <GoogleMaps className="size-6 sm:size-7" />
                     Google Maps
                   </Link>
